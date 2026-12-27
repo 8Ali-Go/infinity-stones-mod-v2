@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "infinitystones",
+  "version": "1.0.0",
+  "name": "Infinity Stones Mod",
+  "description": "Adds five Infinity Stones with colored drop particles.",
+  "authors": [
+    "8Ali-Go"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.infinitystones.InfinityStonesMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
